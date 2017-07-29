@@ -17,4 +17,6 @@ Terminology
   * Create Subnets on VPC
   * 10.2.0.0/24 represents 10.2.0.0 to 10.2.0.255 (24 stands for 24 bits)
   * 10.2.0.0/16 represents 10.2.[0-255].[0-255]
+  * Route table is tied to VPC
+    * Adding 0.0.0.0/0 enables public access after the Internet gateway is attached to the VPC
 
