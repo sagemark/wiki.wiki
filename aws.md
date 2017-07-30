@@ -30,6 +30,7 @@ Terminology
     * disposable
     * launch 1 to 1000s
   * 1 machine is called an instance
+* Log into launched instance with cert: ssh -i aws-live-lessons.pem ec2-user@[public ip]
 
 * AMI - Amazon machine image
   * bit for bit copy of root volume
