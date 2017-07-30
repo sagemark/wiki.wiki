@@ -22,5 +22,5 @@ Terminology
 * NACL - Network Security Group is applied to a subnet
   * stateless
 * Security group is applied to an instance
-  * stateful
+  * stateful (security group recognizes that outgoing traffic is in response to packets that are initiated on 80 and 443)
 
