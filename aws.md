@@ -19,4 +19,6 @@ Terminology
   * 10.2.0.0/16 represents 10.2.[0-255].[0-255]
   * Route table is tied to VPC
     * Adding 0.0.0.0/0 enables public access after the Internet gateway is attached to the VPC
+* NACL - Network Security Group is applied to a subnet
+* Security group is applied to an instance
 
