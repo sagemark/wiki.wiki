@@ -20,7 +20,14 @@ Terminology
   * Route table is tied to VPC
     * Adding 0.0.0.0/0 enables public access after the Internet gateway is attached to the VPC
 * NACL - Network Security Group is applied to a subnet
-  * stateless
+  * stateless - need to specify inbound and outbound rules
+
 * Security group is applied to an instance
   * stateful (security group recognizes that outgoing traffic is in response to packets that are initiated on 80 and 443)
+
+* EC2 - Elastic Cloud Compute
+  * Virtual machines
+    * disposable
+    * launch 1 to 1000s
+  * 1 machine is called an instance
 
