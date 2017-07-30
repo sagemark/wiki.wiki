@@ -2,7 +2,7 @@ Terminology
 * IAM - [Identity and access Management](https://console.aws.amazon.com/iam/home#/home)
   * Protect master account (root)*
   * Leverage groups
-  * Grant leas privilege
+  * Grant least privilege
   * Implement strong password policy
   * Leverage roles for cross-account access
   * Use deny statements for added security
