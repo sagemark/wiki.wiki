@@ -34,6 +34,11 @@ Terminology
 * Instance metadata service
   * Log into launched instance with cert: ssh -i aws-live-lessons.pem ec2-user@[public ip]
 
+* EBS - Elastic Block Store
+  * Magnetic volumes
+  * General purpose [SSD](https://en.wikipedia.org/wiki/Solid-state_drive)
+  * Provisioned IOPS SSD
+
 * AMI - Amazon machine image
   * bit for bit copy of root volume
   * stored in s3 (no direct access)
