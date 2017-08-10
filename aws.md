@@ -44,3 +44,7 @@ Terminology
   * stored in s3 (no direct access)
   * launch clones of original
 
+* Ten minute tutorials
+  * [Launch a linux instance](https://github.com/sagemark/wiki/wiki/Launch-a-Linux-Virtual-Machine)
+
+
