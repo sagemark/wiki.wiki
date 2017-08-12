@@ -9,3 +9,4 @@ Cloud Computing
   * Infrastructure as a service
   * Software as a service
   * Platform as a service
+* Regions
