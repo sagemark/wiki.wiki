@@ -20,3 +20,6 @@ Cloud Computing
 * Edge locations (serves AWS content delivery network - Amazon Cloud front; )
   * Cache content 
   * Also serves Route 53 which is Amazon's global DNS service
+
+* Scopes of service
+![Scopes of service](https://github.com/sagemark/wiki/blob/master/images/scopes-of-service.jpg)
