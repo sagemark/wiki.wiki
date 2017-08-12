@@ -25,3 +25,4 @@ Cloud Computing
 
 * Security in AWS
 
+![Scopes of service](https://github.com/sagemark/wiki/blob/master/images/aws-identity-and-access-management.jpg)
