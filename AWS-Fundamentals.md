@@ -21,5 +21,7 @@ Cloud Computing
   * Cache content 
   * Also serves Route 53 which is Amazon's global DNS service
 
-* Scopes of service
 ![Scopes of service](https://github.com/sagemark/wiki/blob/master/images/scopes-of-service.jpg)
+
+* Security in AWS
+
