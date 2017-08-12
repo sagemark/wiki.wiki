@@ -9,4 +9,4 @@ Cloud Computing
   * Infrastructure as a service
   * Software as a service
   * Platform as a service
-* Regions
+* [Regions](https://github.com/sagemark/wiki/blob/master/images/aws-regions.png)
