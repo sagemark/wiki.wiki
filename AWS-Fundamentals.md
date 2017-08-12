@@ -11,4 +11,4 @@ Cloud Computing
   * Platform as a service
 * Regions
 
-                 ![](https://github.com/sagemark/wiki/blob/master/images/aws-regions.jpg)
+![](https://github.com/sagemark/wiki/blob/master/images/aws-regions.jpg)
