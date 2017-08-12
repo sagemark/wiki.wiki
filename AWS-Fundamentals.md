@@ -11,7 +11,7 @@ Cloud Computing
   * Platform as a service
 * Regions (primary building block of AWS)
 
-![AWS Regions]            (https://github.com/sagemark/wiki/blob/master/images/aws-regions.jpg)
+![AWS Regions](https://github.com/sagemark/wiki/blob/master/images/aws-regions.jpg)
 
 * Availability Zones (collection of data centers connected with private fiber)
   * Key to high availability and fault tolerance
