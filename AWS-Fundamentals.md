@@ -28,3 +28,5 @@ Cloud Computing
 Identity and Access Management is for authenticating and authorizing users and groups of users against the AWS api
 
 ![Security in AWS](https://github.com/sagemark/wiki/blob/master/images/aws-identity-and-access-management.jpg)
+
+![Permissions and policies](https://github.com/sagemark/wiki/blob/master/images/permissions-and-policies.png)
