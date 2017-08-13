@@ -30,3 +30,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 ![Security in AWS](https://github.com/sagemark/wiki/blob/master/images/aws-identity-and-access-management.jpg)
 
 ![Permissions and policies](https://github.com/sagemark/wiki/blob/master/images/permissions-and-policies.png)
+
+Default is explicit deny
