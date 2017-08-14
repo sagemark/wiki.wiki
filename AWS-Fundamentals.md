@@ -41,3 +41,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Resource Policies](resource-policies)
 
+[Virtual Private Cloud](Virtual-Private-Cloud)
+
