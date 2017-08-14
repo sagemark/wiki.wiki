@@ -37,3 +37,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 ![Understanding roles](https://github.com/sagemark/wiki/blob/master/images/understanding-roles.jpg)
 
+[Federated Users](Federated-Users)
+
