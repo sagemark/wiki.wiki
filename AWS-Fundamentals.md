@@ -35,3 +35,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 ![Permissions and policies](https://github.com/sagemark/wiki/blob/master/images/permissions-and-policies-detail.jpg)
 
+![Understanding roles](https://github.com/sagemark/wiki/blob/master/images/understanding-roles.jpg)
+
