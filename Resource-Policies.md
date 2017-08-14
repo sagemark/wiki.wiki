@@ -1,1 +1,1 @@
-jj
+![Resource Policies](https://github.com/sagemark/wiki/blob/master/images/resource-policies.jpg)
