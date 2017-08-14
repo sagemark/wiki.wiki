@@ -1,0 +1,1 @@
+![Federated users](https://github.com/sagemark/wiki/blob/master/images/federated-users.jpg)
