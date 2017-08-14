@@ -31,3 +31,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 ![Permissions and policies](https://github.com/sagemark/wiki/blob/master/images/permissions-and-policies.png)
 
+![Amazon resource name](https://github.com/sagemark/wiki/blob/master/images/arn.jpg)
+
