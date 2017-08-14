@@ -1,3 +1,7 @@
 ![VPC](https://github.com/sagemark/wiki/blob/master/images/vpc-intro.jpg)
 
-The number after the slash represents the number of consecutive 1's in the subnet mask. For example, 192.168.10.0/24 is equal to the network 192.168.10.0 with a 255.255.255.0 subnet mask. If you convert 255.255.255.0 to binary, you end up with 24 consecutive 1's:
+The number after the slash represents the number of consecutive 1's in the subnet mask. For example, 192.168.10.0/24 is equal to the network 192.168.10.0 with a 255.255.255.0 subnet mask. If you convert 255.255.255.0 to binary, you end up with 24 consecutive 1's
+
+Need to attach subnets before you can launch any EC2 instances
+
+![Create subnet](https://github.com/sagemark/wiki/blob/master/images/create-subnet.jpg)
