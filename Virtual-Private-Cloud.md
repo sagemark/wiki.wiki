@@ -6,4 +6,8 @@ Need to attach subnets before you can launch any EC2 instances
 
 ![Create subnet](https://github.com/sagemark/wiki/blob/master/images/create-subnet.jpg)
 
+Notice that 551 ip addresses are available instead of 256
+* First 4 reserved by AWS for routing and local vpc dns
+* Last 1 reserved by AWS (255) not used by AWS
+
 ![Created subnet](https://github.com/sagemark/wiki/blob/master/images/created-subnet.jpg)
