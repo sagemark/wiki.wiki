@@ -5,3 +5,5 @@ The number after the slash represents the number of consecutive 1's in the subne
 Need to attach subnets before you can launch any EC2 instances
 
 ![Create subnet](https://github.com/sagemark/wiki/blob/master/images/create-subnet.jpg)
+
+![Created subnet](https://github.com/sagemark/wiki/blob/master/images/created-subnet.jpg)
