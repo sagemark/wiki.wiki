@@ -39,3 +39,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Federated Users](Federated-Users)
 
+[Resource Policies](resource-policies)
+
