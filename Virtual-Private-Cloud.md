@@ -1,1 +1,3 @@
 ![VPC](https://github.com/sagemark/wiki/blob/master/images/vpc-intro.jpg)
+
+The number after the slash represents the number of consecutive 1's in the subnet mask. For example, 192.168.10.0/24 is equal to the network 192.168.10.0 with a 255.255.255.0 subnet mask. If you convert 255.255.255.0 to binary, you end up with 24 consecutive 1's:
