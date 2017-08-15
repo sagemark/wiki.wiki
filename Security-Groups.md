@@ -6,3 +6,4 @@
 
 Create security group and set up ports for inbound rules
 ![Security Groups](https://github.com/sagemark/wiki/blob/master/images/security-inbound.jpg)
+* Outbound rules do not need to be specified because security groups are stateful
