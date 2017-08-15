@@ -10,3 +10,6 @@ Create security group and set up ports for inbound rules
 
 Create a security group to ssh from your computer
 ![SSH from my ip](https://github.com/sagemark/wiki/blob/master/images/ssh-from-my-ip.jpg)
+
+Change security groups on an instance
+![Change security groups](https://github.com/sagemark/wiki/blob/master/images/change-security-groups.jpg)
