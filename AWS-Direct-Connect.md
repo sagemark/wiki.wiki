@@ -1,1 +1,1 @@
-jj
+![AWS Direct Connect](https://github.com/sagemark/wiki/blob/master/images/aws-direct-connect.jpg)
