@@ -1,1 +1,1 @@
-jj
+![VPN](https://github.com/sagemark/wiki/blob/master/images/vpn-example.jpg)
