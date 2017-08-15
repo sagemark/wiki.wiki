@@ -51,3 +51,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [VPN](Virtual-Private-Network)
 
+[AWS Direct Connect](AWS-Direct-Connect)
+
