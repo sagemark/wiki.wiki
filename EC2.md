@@ -1,1 +1,1 @@
-![EC2 intro]((https://github.com/sagemark/wiki/blob/master/images/ec2-intro.jpg)
+![EC2 intro](https://github.com/sagemark/wiki/blob/master/images/ec2-intro.jpg)
