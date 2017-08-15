@@ -7,3 +7,6 @@
 Create security group and set up ports for inbound rules
 ![Security Groups](https://github.com/sagemark/wiki/blob/master/images/security-inbound.jpg)
 * Outbound rules do not need to be specified because security groups are stateful
+
+Create a security group to ssh from your computer
+![SSH from my ip](https://github.com/sagemark/wiki/blob/master/images/ssh-from-my-ip.jpg)
