@@ -53,3 +53,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [AWS Direct Connect](AWS-Direct-Connect)
 
+[Elastic Cloud Compute - EC2](EC2)
+
