@@ -11,3 +11,15 @@ Notice that 551 ip addresses are available instead of 256
 * Last 1 reserved by AWS (255) not used by AWS
 
 ![Created subnet](https://github.com/sagemark/wiki/blob/master/images/created-subnet.jpg)
+
+Create Internet Gateway
+
+![Created subnet](https://github.com/sagemark/wiki/blob/master/images/create-internet-gateway.jpg)
+
+Attach gateway to subnets
+
+![Attach to subnets](https://github.com/sagemark/wiki/blob/master/images/attach-routes-to-internet-gateway.jpg)
+
+Auto assign ips for public availability
+
+![Auto assign](https://github.com/sagemark/wiki/blob/master/images/auto-assign-ips.jpg)
