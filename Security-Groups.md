@@ -3,3 +3,6 @@
 
 * NACL are stateless and applied to subnet
 * Security groups are stateful and apply to individual EC2 instances 
+
+Create security group and set up ports for inbound rules
+![Security Groups](https://github.com/sagemark/wiki/blob/master/images/security-inbound.jpg)
