@@ -16,9 +16,9 @@ Create Internet Gateway
 
 ![Created subnet](https://github.com/sagemark/wiki/blob/master/images/create-internet-gateway.jpg)
 
-Attach gateway to subnets
+Attach gateway to route tables
 
-![Attach to subnets](https://github.com/sagemark/wiki/blob/master/images/attach-routes-to-internet-gateway.jpg)
+![Attach to route tables](https://github.com/sagemark/wiki/blob/master/images/attach-routes-to-internet-gateway.jpg)
 
 Auto assign ips for public availability
 
