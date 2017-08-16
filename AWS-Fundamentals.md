@@ -57,3 +57,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Key Pairs](Key-Pairs)
 
+[Instance Metadata Service](Instance-Metadata-Service)
+
