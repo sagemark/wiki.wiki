@@ -1,1 +1,1 @@
-jj
+![Bootstrapping with Userdata](https://github.com/sagemark/wiki/blob/master/images/bootstrap-with-userdata.jpg)
