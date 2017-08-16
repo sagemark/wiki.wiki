@@ -27,4 +27,5 @@ security-groups
 services/
 [ec2-user@ip-10-2-0-228 ~]$ curl http://169.254.169.254/latest/meta-data/instance-id
 i-0f72a13f95c44fdad
-[ec2-user@ip-10-2-0-228 ~]```
+[ec2-user@ip-10-2-0-228 ~]
+```
