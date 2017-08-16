@@ -55,3 +55,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Elastic Cloud Compute - EC2](EC2)
 
+[Key Pairs](Key-Pairs)
+
