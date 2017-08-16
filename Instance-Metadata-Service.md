@@ -27,5 +27,11 @@ security-groups
 services/
 [ec2-user@ip-10-2-0-228 ~]$ curl http://169.254.169.254/latest/meta-data/instance-id
 i-0f72a13f95c44fdad
-[ec2-user@ip-10-2-0-228 ~]
+[ec2-user@ip-10-2-0-228 ~]$ export instanceId=$(curl http://169.254.169.254/latest/meta-data/instance-id)
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100    19  100    19    0     0   7013      0 --:--:-- --:--:-- --:--:--  9500
+[ec2-user@ip-10-2-0-228 ~]$ echo $instanceId
+i-0f72a13f95c44fdad
+[ec2-user@ip-10-2-0-228 ~]$ 
 ```
