@@ -59,3 +59,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Instance Metadata Service](Instance-Metadata-Service)
 
+[Bootstrapping with Userdata](Bootstrapping-with-Userdata)
+
