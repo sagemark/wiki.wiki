@@ -61,3 +61,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Bootstrapping with Userdata](Bootstrapping-with-Userdata)
 
+[Billing options](Billing-Options)
+
