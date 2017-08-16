@@ -1,1 +1,1 @@
-jj
+![Instance Metadata Service](https://github.com/sagemark/wiki/blob/master/images/instance-metadata-service.jpg)
