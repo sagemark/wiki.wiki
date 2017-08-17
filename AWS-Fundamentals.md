@@ -16,7 +16,7 @@ Cloud Computing
 
 * [Security in AWS](Security-in-AWS)
 
-
+* [Amazon resource names](Amazon-resource-names)
 
 [Virtual Private Cloud](Virtual-Private-Cloud)
 
