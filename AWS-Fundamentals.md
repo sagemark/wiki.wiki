@@ -63,5 +63,5 @@ Identity and Access Management is for authenticating and authorizing users and g
 
 [Billing options](Billing-Options)
 
-[Highly-Available Web Application](HA Web Application)
+[Highly-Available Web Application](HA-Web-Application)
 
