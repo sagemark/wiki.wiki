@@ -6,3 +6,6 @@
 * EBS volumes are created per availability zones
 
 ![](https://github.com/sagemark/wiki/blob/master/images/storage-gateway.jpg)
+
+* Storage gateway is good when you have a lot of files/data stored locally but are not ready to move to cloud
+* Good Disaster Recovery Solution
