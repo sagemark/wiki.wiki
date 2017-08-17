@@ -34,3 +34,5 @@
 
 [AWS Lamda](AWS-Lamda)
 
+[Storage options](Storage-options)
+
