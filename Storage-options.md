@@ -11,3 +11,8 @@
 * Good Disaster Recovery Solution
 
 ![](https://github.com/sagemark/wiki/blob/master/images/simple-storage-intro.jpg)
+
+* Pay for what you use
+* Mutipart upload required because upload limit is less than Object size limit
+
+![](https://github.com/sagemark/wiki/blob/master/images/storage-vs-block.jpg)
