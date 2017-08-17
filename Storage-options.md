@@ -9,3 +9,5 @@
 
 * Storage gateway is good when you have a lot of files/data stored locally but are not ready to move to cloud
 * Good Disaster Recovery Solution
+
+![](https://github.com/sagemark/wiki/blob/master/images/simple-storage-intro.jpg)
