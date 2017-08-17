@@ -10,13 +10,13 @@ Cloud Computing
   * Software as a service
   * Platform as a service
 
-* [Regions](Regions)
+[Regions](Regions)
 
-* [Scopes of service](Scopes-of-service)
+[Scopes of service](Scopes-of-service)
 
-* [Security in AWS](Security-in-AWS)
+[Security in AWS](Security-in-AWS)
 
-* [Amazon resource names](Amazon-resource-names)
+[Amazon resource names](Amazon-resource-names)
 
 [Virtual Private Cloud](Virtual-Private-Cloud)
 
