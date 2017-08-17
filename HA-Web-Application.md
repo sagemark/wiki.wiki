@@ -1,1 +1,1 @@
-ff
+![HA example](https://github.com/sagemark/wiki/blob/master/images/ha-web-application.jpg)
