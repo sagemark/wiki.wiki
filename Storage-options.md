@@ -1,0 +1,1 @@
+![](../blob/master/images/storage-options.jpeg)
