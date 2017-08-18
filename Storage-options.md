@@ -16,3 +16,5 @@
 * Mutipart upload required because upload limit is less than Object size limit
 
 ![](https://github.com/sagemark/wiki/blob/master/images/storage-vs-block.jpg)
+
+![](https://github.com/sagemark/wiki/blob/master/images/bs-with-resource-policies.jpg)
