@@ -18,3 +18,5 @@
 ![](https://github.com/sagemark/wiki/blob/master/images/storage-vs-block.jpg)
 
 ![](https://github.com/sagemark/wiki/blob/master/images/bs-with-resource-policies.jpg)
+
+![](https://github.com/sagemark/wiki/blob/master/images/bucket-read-policy.jpg)
