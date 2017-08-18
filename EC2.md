@@ -5,3 +5,5 @@ When launching a Windows instance, open up port 3389 for Remote Desktop. You'll 
 When instance is in a state that ends with 'ing', you are being billed: stopping, pending, running, etc..
 
 ![](https://github.com/sagemark/wiki/blob/master/images/instance-store-volumes.jpg)
+* included in cost of EC2 instance
+* list of machines is not comprehensive
