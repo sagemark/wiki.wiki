@@ -1,0 +1,1 @@
+![Amazon resource name](https://github.com/sagemark/wiki/blob/master/images/ebs-intro.jpg)
