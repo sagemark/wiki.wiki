@@ -61,3 +61,4 @@ tmpfs             508684       0    508684   0% /dev/shm
 ```
 
 ![](https://github.com/sagemark/wiki/blob/master/images/ebs-snapshots.jpg)
+![](https://github.com/sagemark/wiki/blob/master/images/ebs-snapshots-lifecycle.jpg)
