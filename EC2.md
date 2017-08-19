@@ -12,10 +12,19 @@ To ssh to instance
 * chmod 600 to the pem file
 * ssh -i ./ten-minute-tutorials.pem ec2-user@1.1.1.1
 
-To list the mounted volumes
+To list the mounted volumes (default for newly created instance)
 ```
 [ec2-user@ip-172-31-41-206 ~]$ lsblk
 NAME    MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
 xvda    202:0    0   8G  0 disk 
 └─xvda1 202:1    0   8G  0 part /
 [ec2-user@ip-172-31-41-206 ~]$ ```
+
+List volumes after attaching an EBS volume
+```
+NAME    MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
+xvda    202:0    0    8G  0 disk 
+└─xvda1 202:1    0    8G  0 part /
+xvdf    202:80   0  100G  0 disk 
+[ec2-user@ip-172-31-41-206 ~]$ 
+```
