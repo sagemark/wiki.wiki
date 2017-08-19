@@ -7,3 +7,7 @@ When instance is in a state that ends with 'ing', you are being billed: stopping
 ![](https://github.com/sagemark/wiki/blob/master/images/instance-store-volumes.jpg)
 * included in cost of EC2 instance
 * list of machines is not comprehensive
+
+To ssh to instance
+* chmod 600 to the pem file
+* ssh -i ./ten-minute-tutorials.pem ec2-user@1.1.1.1
