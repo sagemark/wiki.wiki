@@ -59,3 +59,5 @@ tmpfs             508684       0    508684   0% /dev/shm
 /dev/xvdf      103081248   61044  97760940   1% /mnt/data
 [ec2-user@ip-172-31-41-206 ~]$
 ```
+
+![](https://github.com/sagemark/wiki/blob/master/images/ebs-snapshots.jpg)
