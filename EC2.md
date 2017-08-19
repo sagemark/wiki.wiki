@@ -13,7 +13,8 @@ To ssh to instance
 * ssh -i ./ten-minute-tutorials.pem ec2-user@1.1.1.1
 
 To list the mounted volumes
-```[ec2-user@ip-172-31-41-206 ~]$ lsblk
+```
+[ec2-user@ip-172-31-41-206 ~]$ lsblk
 NAME    MAJ:MIN RM SIZE RO TYPE MOUNTPOINT
 xvda    202:0    0   8G  0 disk 
 └─xvda1 202:1    0   8G  0 part /
