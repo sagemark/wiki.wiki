@@ -22,6 +22,7 @@ xvda    202:0    0   8G  0 disk
 
 List volumes after attaching an EBS volume
 ```
+[ec2-user@ip-172-31-41-206 ~]$ lsblk
 NAME    MAJ:MIN RM  SIZE RO TYPE MOUNTPOINT
 xvda    202:0    0    8G  0 disk 
 └─xvda1 202:1    0    8G  0 part /
