@@ -48,3 +48,5 @@
 
 [Amazon Kinesis](Amazon-Kinesis)
 
+[Amazon Elastic MapReduce](Amazon-Elastic-MapReduce)
+
