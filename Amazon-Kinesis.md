@@ -4,4 +4,6 @@
 
 ![](https://github.com/sagemark/wiki/blob/master/images/kinesis-details.jpg)
 
+![](https://github.com/sagemark/wiki/blob/master/images/kinesis-details2.jpg)
+
 
