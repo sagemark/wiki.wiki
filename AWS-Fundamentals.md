@@ -46,3 +46,5 @@
 
 [Amazon Redshift](Amazon-Redshift)
 
+[Amazon Kinesis](Amazon-Kinesis)
+
