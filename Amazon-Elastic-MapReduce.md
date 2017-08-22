@@ -1,0 +1,1 @@
+![](https://github.com/sagemark/wiki/blob/master/images/big-data-with-mapreduce.jpg)
