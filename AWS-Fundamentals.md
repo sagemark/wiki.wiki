@@ -63,6 +63,9 @@ Application Management Services
 
 [Amazon Simple Notification Service](Amazon-Simple-Notification-Service)
 
+[Amazon Simple Email Service](Amazon-Simple-Email-Service)
+
+
 
 
 
