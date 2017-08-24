@@ -1,1 +1,1 @@
-![Scopes of service](https://github.com/sagemark/wiki/blob/master/images/scopes-of-service.jpg)
+![](https://github.com/sagemark/wiki/blob/master/images/scopes-of-service.jpg)
