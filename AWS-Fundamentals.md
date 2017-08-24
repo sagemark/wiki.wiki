@@ -54,11 +54,10 @@
 
 [Amazon Cloudwatch](Amazon-Cloudwatch)
 
-[Amazon Cloudformation](Amazon-Cloudformation)
-
-[Elastic Beanstalk](Elastic-Beanstalk)
-
-[AWS OpsWorks](AWS-OpsWorks)
+Application Management Services
+* [Amazon Cloudformation](Amazon-Cloudformation)
+* [Elastic Beanstalk](Elastic-Beanstalk)
+* [AWS OpsWorks](AWS-OpsWorks)
 
 
 
