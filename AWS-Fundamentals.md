@@ -59,5 +59,9 @@ Application Management Services
 * [Elastic Beanstalk](Elastic-Beanstalk)
 * [AWS OpsWorks](AWS-OpsWorks)
 
+[Amazon Simple Queue Service](Amazon-Simple-Queue-Service)
+
+
+
 
 
