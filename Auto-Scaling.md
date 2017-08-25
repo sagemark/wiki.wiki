@@ -12,5 +12,7 @@
 
 ![](https://github.com/sagemark/wiki/blob/master/images/self-healing-services.jpg)
 
+![](https://github.com/sagemark/wiki/blob/master/images/demand-based-scaling.jpg)
+
 
 
