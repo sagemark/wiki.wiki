@@ -71,6 +71,8 @@ Application Management Services
 
 [Elastic Load Balancing](Elastic-Load-Balancing)
 
+[Auto Scaling](Auto-Scaling)
+
 
 
 
