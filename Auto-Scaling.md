@@ -5,3 +5,6 @@
 * As traffic goes up or down AS will increase or decrease the number of machines per specific configuration
 
 ![](https://github.com/sagemark/wiki/blob/master/images/as-requirements.jpg)
+
+![](https://github.com/sagemark/wiki/blob/master/images/as-required-config.jpg)
+
