@@ -8,3 +8,6 @@
 
 ![](https://github.com/sagemark/wiki/blob/master/images/as-required-config.jpg)
 
+![](https://github.com/sagemark/wiki/blob/master/images/as-optional-config.jpg)
+
+
