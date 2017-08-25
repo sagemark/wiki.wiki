@@ -7,5 +7,8 @@
 
 ![](https://github.com/sagemark/wiki/blob/master/images/load-balancing-algorithms.jpg)
 
+Notes
+* Connection Draining - number of seconds to allow requests to finish before removing and instance from the ELB
+
 
 
