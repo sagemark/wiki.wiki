@@ -67,6 +67,8 @@ Application Management Services
 
 [Amazon Cognito](Amazon-Cognito)
 
+[Amazon Mobile Analytics](Amazon-Mobile-Analytics)
+
 
 
 
