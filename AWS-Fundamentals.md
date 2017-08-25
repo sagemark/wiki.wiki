@@ -65,7 +65,7 @@ Application Management Services
 
 [Amazon Simple Email Service](Amazon-Simple-Email-Service)
 
-[Amazon Cognito](Amazon-Cognito])
+[Amazon Cognito](Amazon-Cognito)
 
 
 
