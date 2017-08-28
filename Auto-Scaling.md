@@ -14,5 +14,8 @@
 
 ![](https://github.com/sagemark/wiki/blob/master/images/demand-based-scaling.jpg)
 
+![](https://github.com/sagemark/wiki/blob/master/images/demand-based-scaling-in.jpg)
+
+
 
 
