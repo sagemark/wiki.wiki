@@ -1,0 +1,1 @@
+![](https://github.com/sagemark/wiki/blob/master/images/design-for-failure.jpg)
