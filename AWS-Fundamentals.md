@@ -75,6 +75,8 @@ Application Management Services
 
 [Best Practices](Best-Practices)
 
+[Exam](The Exam)
+
 ![](https://github.com/sagemark/wiki/blob/master/images/the-ideal.jpg)
 
 ![](https://github.com/sagemark/wiki/blob/master/images/ideal-2.jpg)
