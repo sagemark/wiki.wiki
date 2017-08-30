@@ -11,12 +11,20 @@ IAM allows you to manage users and their level of access to the AWS Console.
 * Allows you to se up your own password rotation policy
 * Integrates with many AWS services
 * Support PCI DSS Compliance
+* IAM is universal - spans regions
+* API access
+  * Use access key ID and Secret access key
+* Console access
+  * Use user name and password
+* Always set up multi-factor authentication on root account
 
 Terms
 * Users - end users
 * Groups - collections of users
 * Roles - create roles and assign them to AWS resources
 * Policies - a document that defines 1 or more positions (can attach to users, groups, and roles)
+
+Power user access - allows access to all AWS services except the management of groups and users within IAM.
 
 Region
 * A geographical area
