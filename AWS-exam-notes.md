@@ -51,7 +51,7 @@ S3 - Simple storage service
 * encryption
 * secure data using ACLs and bucket policies
 
-S3 Storage Tier/Classes
+[S3 Storage Tier/Classes](https://aws.amazon.com/s3/storage-classes/)
 * S3
 * S3 - IA (infrequently accessed)
 * Reduced redundancy storage (99.99% durability) - use for stuff that can be regenerated
