@@ -26,6 +26,37 @@ Terms
 
 Power user access - allows access to all AWS services except the management of groups and users within IAM.
 
+S3 - Simple storage service
+* Object based
+* data is spread across multiple devices and facilities
+* 0 bytes to 5TB
+* unlimited storage
+* files stored in buckets
+* S3 is a universal name space, must be unique globally
+* Example bucket: https://s3-eu-west-1.amazonaws.com/acloudguru
+* get HTTP status 200 when bucket is successfully uploaded
+* simple key value storage 
+  * version id
+  * metadata - data about data
+  * subresources 
+    * access control lists
+    * torrent (bit torrent protocol)
+
+* Build for 99.99% availability for the S3 platform
+* Amazon guarantee 99.9% availability
+* Amazon guarantees 99.999999999% durability for S3 information (remember 11 x 9's)
+* tiered storage availability
+* lifecycle managment
+* versioning
+* encryption
+* secure data using ACLs and bucket policies
+
+S3 Storage Tier/Classes
+* S3
+* S3 - IA (infrequently accessed)
+* Reduced redundancy storage (99.99% durability) - use for stuff that can be regenerated
+* Glacier - 3 to 5 hrs to restore from Glacier
+
 Region
 * A geographical area
 * Each region consists of 2 or more Availability Zones (Data Center)
