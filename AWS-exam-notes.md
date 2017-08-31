@@ -41,6 +41,9 @@ S3 - Simple storage service
   * subresources 
     * access control lists
     * torrent (bit torrent protocol)
+For versioning if you have 2 versions of a file at 18k and 22k, the bucket is actually taking up 40K
+
+Deleted buckets that are versioned can be restored by showing versions AND deleting the version with the delete marker
 
 * Build for 99.99% availability for the S3 platform
 * Amazon guarantee 99.9% availability
