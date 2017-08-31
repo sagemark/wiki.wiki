@@ -41,10 +41,6 @@ S3 - Simple storage service
   * subresources 
     * access control lists
     * torrent (bit torrent protocol)
-For versioning if you have 2 versions of a file at 18k and 22k, the bucket is actually taking up 40K
-
-Deleted buckets that are versioned can be restored by showing versions AND deleting the version with the delete marker
-
 * Build for 99.99% availability for the S3 platform
 * Amazon guarantee 99.9% availability
 * Amazon guarantees 99.999999999% durability for S3 information (remember 11 x 9's)
@@ -53,6 +49,31 @@ Deleted buckets that are versioned can be restored by showing versions AND delet
 * versioning
 * encryption
 * secure data using ACLs and bucket policies
+
+For versioning if you have 2 versions of a file at 18k and 22k, the bucket is actually taking up 40K
+
+Deleted buckets that are versioned can be restored by showing versions AND deleting the version with the delete marker
+
+S3 versioning
+* Stores all versions of an object (all writes and delete also)
+* Great back-up tool
+* Once enabled, it cannot be disabled, only suspended
+* Integrates with lifecycle rules
+* Versioning's MFA delete capability, which uses MFA, can be used to provide an additional layer of security.
+
+Cross region replication
+* It applies to objects added to bucket after replication configured, not existing items
+* versioning needs to be enabled on source and destination buckets
+* source and destination buckets cannot be in same regions
+* Deleting a delete marker or deleting a version of an object will not replicate to other bucket
+
+Lifecycle
+* can be used in conjunction with versioning
+* can be applied to current and previous versions
+* Following actions can be done 
+  * Transitions to Standard -IA storage class 30 days after creation data (must be 128 kb)
+  * Archive to Glacier 30 days after IA (if applicable)
+  * permanently delete
 
 [S3 Storage Tier/Classes](https://aws.amazon.com/s3/storage-classes/)
 * S3
