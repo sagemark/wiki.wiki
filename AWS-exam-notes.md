@@ -85,6 +85,36 @@ Region
 * A geographical area
 * Each region consists of 2 or more Availability Zones (Data Center)
 
+Cloudfront
+* Edge location - location where content will be cached (separate from AWS region/az)
+* Origin - origin of all files the CDN will distribute. This can be an
+  * S3 Bucket
+  * EC2 instance
+  * ELB or Route 53
+* Distribution - name given the CDN which consists of a collection of Edge locations
+  * Web distribution - used for websites
+  * RTMP - used for media streaming
+
+Can secure Cloudfront with signed urls or cookies
+
+Edge locations are read and write, objects are cached for TTL.
+* put to an edge location will push object up to origin
+* you can clear cached objects but you will be charged
+
+Cloudfront can be used to deliver your entire website, including dynamic, static, streaming, and interactive content using a global network of edge locations. Requests for your content are automatically routed to the nearest edge location, so content is delivered with the best possible performance. 
+
+Countries can be whitelisted/blacklisted in Cloudfront config
+
+Create Invalidation that stops caching on edge locations (cost associated with it)
+
+It is optimized to work with 
+* S3
+* EC2
+* ELB
+* Route 53
+
+
+
 Edge location
 * Content delivery endpoint for CloudFront
 * Caches large media objects in cloud
