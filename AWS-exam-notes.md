@@ -81,6 +81,39 @@ Lifecycle
 * Reduced redundancy storage (99.99% durability) - use for stuff that can be regenerated
 * Glacier - 3 to 5 hrs to restore from Glacier
 
+Securing buckets
+* by default all newly created buckets are private
+* you can setup access control to your buckets using:
+  * bucket policies
+  * access control lists
+  * can be configured to create access logs with log all requests made to s3 bucket
+
+Encryption
+* In transit
+  * SSL/TLS
+* At rest
+  * server side encryption
+    * S3 managed keys - SSE-S3
+    * AWS Key management service, managed keys SSE-KMS (provides audit trail)
+    * Server side encryption with customer provided keys - SSE-C
+  * client side encryption
+
+AWS Storage Gateway
+
+A service that connects an on-premises software appliance with cloud-based storage to provide seamless and secure integration between an organization's on-premises IT environment and AWS's storage infrastructure. The service enables you to securely store data to the AWS cloud for scalable and cost-effective storage.
+
+AWS storage gateway's software appliance is available for download as a VM image that you install on a host in your datacenter. It supports either VMware ESXi or Microsoft Hiper-V. Once you've installed your gateway and associated it with your AWS account through the activation process, you an use the AWS management console to create the storage gateway option that is right for you.
+
+* File Gateway (NFS) - flat files in S3
+* Volumes Gateway (iSCSI)
+  * stored volumes - all stored on premises
+  * cached volumes 
+* Tape Gateway (VTL) - virtual tape library
+
+File gateway
+files stored in S3, accessed through NFS mount point
+
+
 Region
 * A geographical area
 * Each region consists of 2 or more Availability Zones (Data Center)
