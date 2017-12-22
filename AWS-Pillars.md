@@ -64,4 +64,4 @@ Cost optimization in the cloud consists of 4 areas
 3 best practices
 * preparation
 * operations
-* 
+* responses
