@@ -40,8 +40,28 @@ Performance efficiency in the cloud consist of 4 areas
 
 # Cost Optimization
 ## Design Principles
+* transparently attribute expenditure
+* use managed services to reduce cost of ownership
+* trade capital expense for operating expense
+* benefit from economies of scale
+* stop spending money on data center operations
 ## Definition
+Cost optimization in the cloud consists of 4 areas
+* matched supply and demand
+* cost effective resources
+* expenditure awareness
+* optimizing over time
 
 # Operational Excellence
 ## Design Principles
+* perform operations with code
+* align operations processes to business objectives
+* make regular, small, incremental changes
+* test for responses to unexpected events
+* learn from operational events and failures
+* keep operations procedures current
 ## Definition
+3 best practices
+* preparation
+* operations
+* 
