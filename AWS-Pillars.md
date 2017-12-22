@@ -14,11 +14,29 @@ Security in the cloud consists of 4 areas
 
 # Reliability
 ## Design Principles
+* test recovery procedures
+* automatically recover from failure
+* scale horizontally to increase aggregate system availability
+* stop guessing capacity
 ## Definition
+Reliability in the cloud consists of 3 areas
+* foundations
+* change management
+* failure management
 
 # Performance Efficiency
 ## Design Principles
+* democratize advanced technologies
+* go global in minutes
+* use server-less architectures
+* experiment more often
+
 ## Definition
+Performance efficiency in the cloud consist of 4 areas
+* compute
+* storage
+* database
+* space-time trade-off
 
 # Cost Optimization
 ## Design Principles
